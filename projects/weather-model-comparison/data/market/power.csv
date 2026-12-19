@@ -411,6 +411,7 @@ date,zone,price
 2026-12-15,caiso_sp15,36.65
 2026-12-16,caiso_sp15,43.91
 2026-12-17,caiso_sp15,39.76
+2026-12-18,caiso_sp15,40.13
 2025-11-01,miso_indiana,44.38
 2025-11-02,miso_indiana,33.11
 2025-11-03,miso_indiana,37.99
@@ -823,6 +824,7 @@ date,zone,price
 2026-12-15,miso_indiana,43.32
 2026-12-16,miso_indiana,41.59
 2026-12-17,miso_indiana,43.21
+2026-12-18,miso_indiana,41.26
 2025-11-01,miso_minn,44.25
 2025-11-02,miso_minn,16.42
 2025-11-03,miso_minn,33.04
@@ -1235,6 +1237,7 @@ date,zone,price
 2026-12-15,miso_minn,44.13
 2026-12-16,miso_minn,33.85
 2026-12-17,miso_minn,42.32
+2026-12-18,miso_minn,39.71
 2025-11-01,nyiso_nyc,47.63
 2025-11-02,nyiso_nyc,49.36
 2025-11-03,nyiso_nyc,56.71
